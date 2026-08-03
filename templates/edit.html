@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>EDIT student</h1>
+<form action="/update/{{ student[0] }}" method="POST">
+
+    <label>Name</label><br>
+    <input type="text" name="name" value="{{ student[1] }}"><br><br>
+
+    <label>Age</label><br>
+    <input type="number" name="age" value="{{ student[2] }}"><br><br>
+    
+    <label>Parent</label><br>
+    <input type="text" name="parent" value="{{ student[3] }}"><br><br>
+
+    <button type="submit">UPDATE</button>
+
+    
+</form>
+{% endblock %}

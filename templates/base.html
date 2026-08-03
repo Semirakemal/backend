@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> Student Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body>
+        <nav>
+            <img src="{{ url_for('static', filename='css/im6.jpg') }}">
+            <a href="/">Home</a>
+            <a href="students">Table</a>
+            
+        </nav>
+        <hr>
+        {% block content %}
+        {% endblock %}
+        <scriPt src="{{ url_for('static', filename='css/scribt.js') }}"></scriPt>
+    </body>
+</html>

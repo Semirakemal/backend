@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Registration Successful</h1>
+<h2>Student Information</h2>
+<p>Name: {{ student.name }}</p>
+<p>Age: {{ student.age }}</p>
+<p>Parent: {{ student.parent }}</p>
+<a href="/">Registration Another Student</a>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<form action="/submit" method="POST">
+    <label>Name</label>
+    <br>
+    <input type="text" name="name" placeholder="enter your name">
+    <br><br>
+    <label>Age</label>
+    <br>
+    <input type="number" name="age" placeholder="enter your age">
+    <br><br>
+    <label>Parent Name</label>
+    <br>
+    <input type="text" name="parent" placeholder="enter your parent name">
+    <br> <br>
+    <button type="submit">SUBMIT</button>
+</form>
+{% endblock %}

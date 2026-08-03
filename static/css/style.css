@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(162, 122, 122);
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+
+form{
+    background-color: aliceblue;
+    padding: 47px;
+    width: 32%;
+    height: auto;
+    margin-left: 30%;
+    margin-top: 20px;
+    border-radius: 15px;
+
+}
+
+input{
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(230, 190, 190);
+    color: rgb(237, 227, 227);
+    margin-left: 20%;
+}
+
+button{
+    padding: 7px;
+    border-radius: 10px;
+    background-color: rgb(160, 88, 88);
+    margin-left: 20%;
+    width: 50%;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    font-size: large;
+}
+
+img{
+    width: 29px;
+    height: 29px;
+    border-radius: 58px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 34px;
+    font-size: large;
+}
